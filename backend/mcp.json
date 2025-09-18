@@ -1,0 +1,11 @@
+{
+  "name": "gemini-scheduler",
+  "description": "Meeting Scheduler MCP server that finds free slots and schedules meetings.",
+  "version": "1.0.0",
+  "mcpVersion": "2024-05-30",
+  "entryPoints": {
+    "http": {
+      "url": "http://127.0.0.1:8001/mcp"
+    }
+  }
+}
