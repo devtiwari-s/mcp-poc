@@ -1,0 +1,44 @@
+# Git ignore
+# Ignore environment file with secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.env
+.env.*
+
+# Virtual environments
+venv/
+env/
+.venv/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Testing
+.pytest_cache/
+
+# Type checkers
+.mypy_cache/
+.pytype/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Editor temp files
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
